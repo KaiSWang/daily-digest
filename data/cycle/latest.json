@@ -1,70 +1,70 @@
 {
-  "updatedAt": "2026-12-21",
-  "source": "綜合 TrendForce、DIGITIMES、Omdia、Epignosis Insights、AtlasPCB、各廠財報與法說會",
+  "updatedAt": "2026-12-28",
+  "source": "綜合 TrendForce、DIGITIMES、Omdia、TechInsights、各廠財報與法說會",
   "cycles": [
     {
       "name": "DRAM",
       "phase": "growth",
-      "level": 75,
+      "level": 78,
       "trend": "up",
-      "note": "Q4合約價續漲13-18% QoQ但漲幅趨緩，DDR5現貨價$56.17已連跌5週（4週跌5.9%）。HBM佔DRAM晶圓產能約20%、2027年逼近30%，整體庫存低於10天、需求滿足率僅50-60%，供給仍吃緊但現貨鬆動暗示接近週期高點。",
-      "indicators": ["Q4合約價QoQ+13-18%（較Q3放緩）", "DDR5現貨$56.17、連續5週下跌"]
+      "note": "TrendForce 預估 4Q26 DRAM 合約價 QoQ 上漲達 20%，3Q26 產業營收 QoQ +24.5%，北美 CSP 追加訂單為主要驅力。HBM 供不應求持續，DDR5 模組價格維持約 $440-450 高檔，三大廠產能優先配置 HBM 與伺服器 DRAM。",
+      "indicators": ["4Q26 合約價 QoQ +15~20%", "3Q26 產業營收 QoQ +24.5%"]
     },
     {
       "name": "NAND Flash",
-      "phase": "peak",
-      "level": 85,
+      "phase": "growth",
+      "level": 73,
       "trend": "up",
-      "note": "Q4整體NAND合約價續漲15-20% QoQ，企業級SSD漲23-28% QoQ；TLC SSD合約價年增達303%。Micron逾75%的FY2027產出已被預訂，SK hynix NAND產能配置至年底售罄，新產能最快2027年中才能紓緩。",
-      "indicators": ["企業級SSD合約價QoQ+23-28%", "TLC SSD合約價YoY+303%"]
+      "note": "企業級 SSD 合約價 4Q26 預估 QoQ +23~28%，AI 伺服器大量消耗 NAND 產能導致 2026 年 SSD 價格已較低點上漲約 3 倍。原廠持續控制 wafer 投片量，庫存天數維持低檔，消費端需求疲弱但無法抵銷 AI 端拉貨力道。",
+      "indicators": ["企業級 SSD 4Q26 合約價 QoQ +23~28%", "NAND 合約價 QoQ +15~20%"]
     },
     {
       "name": "晶圓代工",
-      "phase": "growth",
-      "level": 80,
+      "phase": "peak",
+      "level": 85,
       "trend": "up",
-      "note": "Q4全球主要晶圓廠平均稼動率約91%。台積電Q4營收預估$523-543億美元（QoQ+12-16%），先進製程（≤7nm）營收占比79%、市占約94%供不應求。聯電Q4稼動率90-95%，世界先進維持90%以上，8吋產能滿載、全球8吋產能年減約6%。",
-      "indicators": ["Q4全球晶圓廠平均稼動率~91%", "台積電Q4營收預估$523-543億美元、QoQ+12-16%"]
+      "note": "全球成熟製程晶圓代工 Q4 稼動率達 91%，台積電 Q4 營收指引約 543 億美元、毛利率 66.4%，2nm 營收占比升至 8%。聯電 Q4 稼動率突破 90%，2027Q1 代工價格全面喊漲。先進製程產能持續滿載，AI 與 HPC 需求為核心驅力。",
+      "indicators": ["成熟製程 Q4 稼動率 91%", "台積電 Q4 營收指引 $54.3B、毛利率 66.4%"]
     },
     {
       "name": "被動元件",
       "phase": "growth",
-      "level": 70,
+      "level": 72,
       "trend": "up",
-      "note": "AI級高容值MLCC Q3漲24.2% QoQ（YoY+105%），Q4預估再漲8-12%；標準規MLCC Q3漲10% QoQ，Q4預估+4-6%。日韓大廠產能集中於AI伺服器與車用高規品，台廠接單滿載營收創新高，MLCC交期由2-4週延長至6-8週。",
-      "indicators": ["AI級MLCC Q3 QoQ+24.2%、Q4預估再+8-12%", "MLCC交期延長至6-8週"]
+      "note": "AI 伺服器帶動高容值 MLCC 結構性缺貨，高階品交期拉長至 5-10 個月，客戶端溢價 2-3 倍搶貨。日韓大廠 book-to-bill 創疫後新高，產能優先供應 AI 訂單，台廠承接轉單。消費級 MLCC 則供需平衡，價格持平。缺貨預估延續至 2027 上半年。",
+      "indicators": ["高階 MLCC 交期 5-10 個月", "日韓廠 B/B ratio 創疫後新高"]
     },
     {
       "name": "面板",
       "phase": "decline",
-      "level": 25,
+      "level": 28,
       "trend": "down",
-      "note": "10月大世代面板稼動率降至79.6%（MoM-4.2pp），Q4維持低於80%。12月TV/MNT/NB面板價格全面持平，Q4電視面板需求QoQ-4%，NB品牌採購QoQ-25%以上，IT面板廠普遍虧損，京東方、華星、惠科主動減產控庫存。",
-      "indicators": ["10月大世代稼動率79.6%（MoM-4.2pp）", "12月TV/MNT/NB面板價全面持平、NB採購QoQ-25%+"]
+      "note": "Omdia 報告 Q4 面板廠稼動率降至 80% 以下，大世代面板 10 月稼動率 79.6%。12 月 TV、Monitor、NB 面板價格持平止跌，但品牌廠 Q4 採購量下滑約 5%。需求端疲弱，NB 面板需求可能持續低迷至 2027 年初。",
+      "indicators": ["Q4 面板廠稼動率 <80%", "12 月三大應用面板價格持平"]
     },
     {
       "name": "PCB",
       "phase": "growth",
-      "level": 80,
+      "level": 72,
       "trend": "up",
-      "note": "AI伺服器板用高階積層板量為消費品10-15倍，CCL價格YoY+70%，HDI加工費漲30-50%。ABF載板供不應求延續至2029年，臻鼎2027-2028年ABF產能全數售罄，輝達已向Ibiden/SEMCO/欣興支付產能預付款，2027年關鍵材料供需缺口逾20%。",
-      "indicators": ["CCL價格YoY+70%、HDI加工費+30-50%", "主要ABF廠產能售罄至2027-2028年"]
+      "note": "AI 伺服器推動全球 IC 載板市場規模達 $195.1 億美元，ABF 載板及高階 HDI 供給吃緊。全球 PCB 市場 2026 年達 $1,120 億美元，PCB 原物料成本（含銅箔基板）較年初上漲約 70%。手機板需求平穩，AI 伺服器用板為主要成長引擎。",
+      "indicators": ["2026 IC 載板市場 $195.1B", "PCB 原物料成本 YTD +70%"]
     },
     {
       "name": "車用晶片",
       "phase": "recovery",
-      "level": 35,
-      "trend": "flat",
-      "note": "市場高度分化：傳統MCU稼動率僅62%、價格年降15%至$2.38、庫存週期延至18週呈供過於求；但SiC功率元件需求強勁，Q1牽引逆變器安裝量YoY+7.4%，2026年全球預估36.4百萬台（+12.5%）。全球EV滲透率約27%，800V平台帶動SiC需求。",
-      "indicators": ["傳統MCU稼動率62%、價格YoY-15%", "2026年EV牽引逆變器預估36.4M台、YoY+12.5%"]
+      "level": 42,
+      "trend": "up",
+      "note": "功率半導體（SiC/IGBT）需求因 EV 滲透率持續攀升而趨緊，H2 車用功率半導體價格漲幅達 25%。但車用 MCU 庫存仍在修正中，整體車用半導體呈結構性分化。3Q26 全球 NEV 銷量 579 萬輛、YoY +7.6%，SiC 逆變器滲透率持續上升。",
+      "indicators": ["3Q26 全球 NEV 銷量 579 萬輛 YoY +7.6%", "H2 車用功率半導體漲幅達 25%"]
     },
     {
       "name": "IC 設計",
       "phase": "growth",
-      "level": 75,
+      "level": 78,
       "trend": "up",
-      "note": "Q3全球前十大IC設計營收$1,685.7億美元、YoY+81%，NVIDIA獨佔65%達$1,090.8億（YoY+104%）。AI ASIC放量：Broadcom三款XPU量產中、MediaTek首顆AI ASIC出貨並新增第二客戶。消費端因H1拉貨提前，Q4面臨去庫壓力，Novatek手機客戶提前備貨。",
-      "indicators": ["Q3前十大IC設計營收YoY+81%、達$1,685.7億美元", "Broadcom XPU佔營收75%、3款量產中"]
+      "note": "3Q26 全球前十大 IC 設計廠營收達 $1,685.7 億美元、YoY +81%，NVIDIA 市占 65%、博通客製 ASIC 業務 YoY +136% 居成長之冠。AI ASIC 設計案量持續爆發，但消費性 IC 與手機 AP 需求仍偏弱，產業呈 AI 獨強格局。",
+      "indicators": ["3Q26 前十大 IC 設計營收 YoY +81%", "博通客製 ASIC YoY +136%"]
     }
   ]
 }
